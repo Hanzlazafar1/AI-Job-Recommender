@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Job Recommender | Future-Proof Your Career</title>
+    <meta name="description"
+        content="AI-powered resume analysis and job recommendations. Upload your resume and get instant career insights.">
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for FontAwesome -->
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <nav>
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-icon">🤖</span>
+                <span class="logo-text">AI Job Recommender</span>
+            </div>
+            <div class="nav-links">
+                <a href="#how-it-works">How it Works</a>
+                <a href="#analyze" class="btn btn-secondary">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1 class="animate-up">Your Career, <span class="gradient-text">Augmented by AI.</span></h1>
+                <p class="subtitle animate-up delay-1">Upload your resume and let our advanced AI analyze your
+                    potential, identify gaps, and find your next big opportunity.</p>
+
+                <div id="analyze" class="upload-container animate-up delay-2">
+                    <div id="drop-zone" class="drop-zone">
+                        <div class="drop-zone-content">
+                            <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                            <h3>Drop your resume here</h3>
+                            <p>or click to browse (PDF only)</p>
+                            <input type="file" id="resume-input" accept=".pdf" hidden>
+                        </div>
+                    </div>
+                    <div id="file-info" class="file-info hidden">
+                        <span id="filename">resume.pdf</span>
+                        <button id="cancel-file" class="btn-icon">×</button>
+                    </div>
+                    <button id="analyze-btn" class="btn btn-primary btn-large btn-disabled" disabled>Analyze
+                        Resume</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="results" class="results-section hidden">
+            <div class="container">
+                <div class="results-grid">
+                    <div class="result-card glass animate-up" id="summary-card">
+                        <div class="card-header">
+                            <i class="fas fa-file-alt"></i>
+                            <h2>Resume Summary</h2>
+                        </div>
+                        <div class="card-body" id="summary-content">
+                            <!-- Summary injected here -->
+                        </div>
+                    </div>
+
+                    <div class="result-card glass animate-up delay-1" id="skills-card">
+                        <div class="card-header">
+                            <i class="fas fa-bullseye"></i>
+                            <h2>Skills & Gaps</h2>
+                        </div>
+                        <div class="card-body" id="skills-content">
+                            <!-- Skills analysis injected here -->
+                        </div>
+                    </div>
+
+                    <div class="result-card glass animate-up delay-2" id="roadmap-card">
+                        <div class="card-header">
+                            <i class="fas fa-map-signs"></i>
+                            <h2>Career Roadmap</h2>
+                        </div>
+                        <div class="card-body" id="roadmap-content">
+                            <!-- Roadmap injected here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="jobs-container glass animate-up delay-3">
+                    <div class="jobs-header">
+                        <h2>🔍 Recommended Jobs for "<span id="search-query-display"></span>"</h2>
+                    </div>
+                    <div class="jobs-grid">
+                        <div class="job-source">
+                            <h3>LinkedIn Recommendations</h3>
+                            <div id="linkedin-jobs" class="job-list">
+                                <!-- LinkedIn jobs injected here -->
+                            </div>
+                        </div>
+                        <div class="job-source">
+                            <h3>Indeed Recommendations</h3>
+                            <div id="indeed-jobs" class="job-list">
+                                <!-- Indeed jobs injected here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div id="loader" class="loader-overlay hidden">
+            <div class="loader-content">
+                <div class="spinner"></div>
+                <p>AI is analyzing your profile...</p>
+                <p class="loader-sub">This takes about 10-20 seconds</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy;Made with love by Hanzla Zafar</p>
+        </div>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>

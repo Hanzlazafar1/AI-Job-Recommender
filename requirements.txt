@@ -1,0 +1,6 @@
+streamlit
+groq
+openai
+pymupdf
+python-dotenv
+apify-client
