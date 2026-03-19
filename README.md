@@ -1,65 +1,39 @@
-# AI-Powered Job Recommender System 🤖
+# Hire Wire 🚀
 
-An advanced AI-powered system designed to analyze resumes, identify skill gaps, and provide real-time job recommendations from LinkedIn and Indeed.
+**Hire Wire** is an advanced AI-powered career assistant and job recommender system. It leverages a powerful Multi-Agent pipeline to deeply analyze your resume, identify skill gaps, provide an actionable career roadmap, and fetch real-time job recommendations using data from LinkedIn and Indeed.
 
-## 🚀 Features
+## ✨ Features
 
-- **Resume Analysis:** Extracts text from PDF resumes and provides a comprehensive summary using Groq LLM.
-- **Skill Gap Identification:** Analyzes your resume against industry standards to find missing skills and certifications.
-- **Career Roadmap:** Generates a personalized future roadmap to help you achieve your career goals.
-- **Job Recommendations:** Fetches live job listings from LinkedIn and Indeed based on your profile.
-- **Dual Interface:** Comes with both a FastAPI-powered web interface and a Streamlit dashboard.
+- **Multi-Agent AI Pipeline:** Uses 5 specialized agents (Parser, Skills, Coach, Jobs, Cover Letter) powered by LangGraph to process and analyze your career profile.
+- **Smart Resume Parsing:** Extracts text from PDF resumes and provides a comprehensive professional summary.
+- **Skill Gap Identification:** Evaluates your resume exactly like a recruiter to highlight existing skills, pinpoint missing ones (both critical and recommended), and identify your strengths and weaknesses.
+- **Personalized Career Roadmap:** Generates a custom step-by-step roadmap to help you achieve your desired career goals and become market-ready.
+- **Live Job Recommendations:** Automatically determines your optimal job title and fetches live, real-time job listings from **LinkedIn** and **Indeed**.
+- **Automated Cover Letters:** Uses AI to generate a highly tailored cover letter based on your resume and target jobs.
+- **Dual Interface:** Comes with both a sleek FastAPI-powered web interface and a fallback Streamlit dashboard.
 
 ## 🛠️ Tech Stack
 
-- **Backend:** FastAPI, Python
-- **Frontend:** Vanilla JS, CSS, HTML
-- **LLM:** Groq API (Llama3/Mixtral)
+- **Backend:** Python, FastAPI, Uvicorn
+- **AI / LLMs:** Groq API (Llama 3 / Mixtral), LangGraph (Multi-Agent framework)
+- **Frontend:** HTML, CSS, Vanilla JS
 - **Dashboard:** Streamlit
-- **PDF Processing:** PyMuPDF / PDFMiner
+- **Document Processing:** PyMuPDF / PDFMiner
 
 ## 📋 Prerequisites
 
-- Python 3.10+
-- Groq API Key
+Before you begin, ensure you have met the following requirements:
+- **Python 3.10+** installed on your machine.
+- A **Groq API Key** (You can get one from the [Groq Console](https://console.groq.com/)).
 
 ## ⚙️ Installation & Setup
 
 1. **Clone the repository:**
    ```bash
-   git clone <repository-url>
-   cd AI-Powered-Job-Recommender-System
-   ```
+   git clone https://github.com/yourusername/Hire-Wire.git
+   cd Hire-Wire
 
-2. **Create a virtual environment:**
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-   ```
 
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
+Running the Application
 
-4. **Set up environment variables:**
-   Create a `.env` file in the root directory and add your Groq API key:
-   ```env
-   GROQ_API_KEY=your_api_key_here
-   ```
-
-## 🏃 Running the Application
-
-### Option 1: FastAPI Web Interface
-```bash
 python app.py
-```
-Visit `http://localhost:8000` in your browser.
-
-### Option 2: Streamlit Dashboard
-```bash
-streamlit run main.py
-```
-
-## 📄 License
-This project is licensed under the MIT License.
